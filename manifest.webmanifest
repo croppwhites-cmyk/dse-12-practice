@@ -1,0 +1,50 @@
+{
+  "id": "./",
+  "name": "DSE 十二篇｜真題索引 × 原創 MC",
+  "short_name": "DSE十二篇",
+  "description": "DSE 中國語文十二篇指定文言經典：2018–2026 年甲部真題索引，以及 42 條原創 MC 練習。",
+  "lang": "zh-HK",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#f2ede1",
+  "theme_color": "#183a32",
+  "categories": ["education", "books"],
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "原創 MC 練習",
+      "short_name": "原創 MC",
+      "description": "直接打開原創 MC 練習",
+      "url": "./#mc",
+      "icons": [
+        {
+          "src": "icons/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    }
+  ]
+}

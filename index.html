@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="zh-HK">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>DSE 十二篇｜真題索引 × 原創 MC</title>
+  <meta name="description" content="DSE 中國語文十二篇指定文言經典：2018–2026 年甲部真題索引，以及 110 條原創 MC 練習。每條索引可直接做對應考點 MC，可加到手機主畫面，離線都用得。">
+  <meta name="theme-color" content="#183a32">
+  <meta name="color-scheme" content="light">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="DSE十二篇">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">跳至主要內容</a>
+
+  <header class="masthead">
+    <div class="masthead-inner">
+      <div class="brand-row">
+        <span class="brand-mark" aria-hidden="true">十二</span>
+        <div class="brand-copy">
+          <p class="eyebrow">HKDSE 中國語文 · 試卷一甲部</p>
+          <h1>十二篇範文</h1>
+          <p class="tagline">真題索引 × 原創 MC 練習</p>
+        </div>
+        <div class="head-progress" aria-label="原創 MC 進度">
+          <span>MC 進度</span>
+          <strong id="headProgress">0 / 110</strong>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <nav class="tabbar" aria-label="主要分區">
+    <div class="tabbar-inner" role="tablist" aria-label="練習分區">
+      <button class="tab" id="tabIndex" data-tab="index" role="tab" aria-controls="panelIndex" aria-selected="true" type="button">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4.5h10.5a2 2 0 0 1 2 2V20H7a2 2 0 0 1-2-2V4.5Z"/><path d="M8 8h6.5M8 12h6.5M8 16h4"/></svg>
+        真題索引
+      </button>
+      <button class="tab" id="tabMc" data-tab="mc" role="tab" aria-controls="panelMc" aria-selected="false" tabindex="-1" type="button">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 5.5h6v13h-6zM13.5 5.5h6v13h-6z"/><path d="m6.2 11.5 1.2 1.2 2-2.2M15.2 11.5l1.2 1.2 2-2.2"/></svg>
+        原創 MC
+        <span class="tab-count" id="tabMcCount">110</span>
+      </button>
+    </div>
+  </nav>
+
+  <div id="offlineBanner" class="offline-banner" role="status" hidden>而家離線，已下載嘅內容仍可繼續用。</div>
+
+  <main id="main" class="page" tabindex="-1">
+    <section id="panelIndex" class="panel" role="tabpanel" aria-labelledby="tabIndex" data-panel="index">
+      <div class="panel-intro">
+        <p class="kicker">2018—2026 · 九屆 DSE</p>
+        <h2>真題索引</h2>
+        <p>逐屆對照考評局甲部考點，點開官方 PDF，就可以核對原題。</p>
+      </div>
+
+      <div class="stat-strip" aria-label="資料概覽">
+        <div class="stat"><strong>9</strong><span>屆 DSE</span></div>
+        <div class="stat"><strong>101</strong><span>條真題索引</span></div>
+        <div class="stat"><strong>110</strong><span>題原創 MC</span></div>
+      </div>
+
+      <button id="installBtn" class="install-btn" type="button" hidden>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0 4-4m-4 4-4-4M5 19h14"/></svg>
+        安裝到手機主畫面
+      </button>
+      <p id="iosInstallHint" class="ios-hint" hidden>想加到 iPhone 主畫面？用 Safari 嘅「分享」→「加入主畫面」就得。</p>
+
+      <details class="info-box">
+        <summary>收錄原則與資料說明</summary>
+        <div class="info-body">
+          <p>收錄 2018–2026 年考評局中國語文試卷一甲部（指定閱讀篇章）嘅題目資料；2018 年係十二篇指定文言經典首次考核。</p>
+          <p>「篇章」按題目引文及選項涉及嘅指定篇章標示；跨篇題會同時列出相關篇章，所以按其中一篇篩選都搵得到。</p>
+          <p>2021 年按考評局官方「考生表現示例（試卷一）」核對，其餘年份按考評局中國語文科教師會議「試卷一」簡報核對。考點文字經整理及濃縮，原題以考評局資料為準。</p>
+          <p>真題版權屬香港考試及評核局。呢個頁面唔係考評局官方產品；如官方資料更新，以考評局公布為準。</p>
+        </div>
+      </details>
+
+      <div class="filter-card">
+        <div class="fields fields-index">
+          <label class="field" for="indexYear">
+            <span>年份</span>
+            <select id="indexYear"></select>
+          </label>
+          <label class="field" for="indexUnit">
+            <span>篇章</span>
+            <select id="indexUnit"></select>
+          </label>
+        </div>
+        <div class="filter-foot">
+          <p id="indexCount" class="count" aria-live="polite">顯示 101 / 101 條索引</p>
+          <button id="indexReset" class="btn-link" type="button" hidden>清除篩選</button>
+        </div>
+      </div>
+
+      <div id="indexList" class="index-list" aria-live="polite"></div>
+      <div id="indexEmpty" class="empty-state" hidden>
+        <span class="empty-mark" aria-hidden="true">冇</span>
+        <h3>搵唔到符合條件嘅索引</h3>
+        <p>試下清除年份或篇章篩選。</p>
+        <button class="btn btn-secondary" id="indexEmptyReset" type="button">清除篩選</button>
+      </div>
+
+      <p class="section-note">索引只列年份、題號、篇章、考點及官方連結，唔會轉載真題全文。按「官方 PDF」會在新分頁開啟考評局資料。</p>
+    </section>
+
+    <section id="panelMc" class="panel" role="tabpanel" aria-labelledby="tabMc" data-panel="mc" hidden>
+      <div class="progress-card">
+        <div class="progress-top">
+          <div>
+            <p class="kicker">你的進度</p>
+            <h2>原創 MC 練習</h2>
+          </div>
+          <p class="progress-fraction"><strong id="progressAnswered">0</strong><span>/ 110</span></p>
+        </div>
+        <div class="progress-track" role="progressbar" aria-label="原創 MC 完成進度" aria-valuemin="0" aria-valuemax="110" aria-valuenow="0" id="progressBar">
+          <span id="progressFill"></span>
+        </div>
+        <div class="progress-stats">
+          <div><strong id="statAnswered">0</strong><span>已答</span></div>
+          <div><strong id="statAccuracy">—</strong><span>答對率</span></div>
+          <div><strong id="statWrong">0</strong><span>錯題本</span></div>
+        </div>
+        <div class="progress-foot">
+          <span>進度只存呢部裝置嘅瀏覽器</span>
+          <button id="clearProgress" class="btn-link danger" type="button">清除進度</button>
+        </div>
+      </div>
+
+      <div class="filter-card">
+        <div class="fields fields-mc">
+          <label class="field" for="mcUnit">
+            <span>篇章</span>
+            <select id="mcUnit"></select>
+          </label>
+          <label class="field" for="mcType">
+            <span>題型</span>
+            <select id="mcType"></select>
+          </label>
+        </div>
+        <div class="filter-foot mc-filter-foot">
+          <p id="mcCount" class="count" aria-live="polite">顯示 110 / 110 題</p>
+          <label class="wrong-toggle" for="wrongOnly">
+            <input id="wrongOnly" type="checkbox">
+            <span class="switch" aria-hidden="true"></span>
+            <span>只做錯題本 <b id="wrongCountInline">0</b></span>
+          </label>
+        </div>
+        <div class="filter-actions">
+          <button id="mcReset" class="btn-link" type="button" hidden>清除篩選</button>
+        </div>
+      </div>
+
+      <div id="questionWrap">
+        <div class="qnav-row" id="qnavRow">
+          <span class="qnav-label">題目導航</span>
+          <div id="qnav" class="qnav" role="group" aria-label="題目導航"></div>
+        </div>
+        <article id="questionCard" class="question-card" tabindex="-1"></article>
+        <div id="mcEmpty" class="empty-state" hidden>
+          <span class="empty-mark" aria-hidden="true">空</span>
+          <h3 id="mcEmptyTitle">呢個篩選暫時冇題目</h3>
+          <p id="mcEmptyText">試下清除篇章或題型篩選。</p>
+          <button class="btn btn-secondary" id="mcEmptyReset" type="button">查看全部題目</button>
+        </div>
+      </div>
+
+      <p class="section-note">110 題原創 MC 按真題考點設計，並唔係考評局試題或官方答案；只供練習。每條真題索引都可以直接撳「做呢條考點 MC」。答錯題會自動入錯題本，重做答對會標示「已訂正」。</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p class="footer-title">十二篇 · 溫習小工具</p>
+    <p>真題索引 2018–2026 · 非考評局官方產品。原創 MC 僅供練習；進度只儲存在你而家用緊嘅瀏覽器，唔會上傳。</p>
+  </footer>
+
+  <dialog id="clearDialog" class="confirm-dialog" aria-labelledby="clearTitle">
+    <h2 id="clearTitle">確定清除進度？</h2>
+    <p>清除後，呢部裝置嘅答題記錄、錯題同進度會全部移除，不能復原。</p>
+    <div class="dialog-actions">
+      <button class="btn btn-secondary" id="clearCancel" type="button">取消</button>
+      <button class="btn btn-danger" id="clearConfirm" type="button">確認清除</button>
+    </div>
+  </dialog>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <noscript><p class="noscript">呢個練習需要開啟 JavaScript 先可以用。</p></noscript>
+
+  <script src="./data.js" defer></script>
+  <script src="./app.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="DSE 十二篇">
+  <rect width="64" height="64" rx="15" fill="#183a32"/>
+  <rect x="8" y="8" width="48" height="48" rx="10" fill="none" stroke="#e9d8b2" stroke-width="2"/>
+  <text x="32" y="40" text-anchor="middle" font-family="Songti SC,STSong,Noto Serif CJK TC,serif" font-size="27" font-weight="700" fill="#f7ead0">十二</text>
+  <circle cx="49" cy="49" r="4.5" fill="#ad4934"/>
+</svg>
